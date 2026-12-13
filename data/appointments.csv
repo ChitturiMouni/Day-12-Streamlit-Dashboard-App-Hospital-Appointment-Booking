@@ -1,0 +1,901 @@
+appointment_id,appointment_date,department,status,booking_channel,appointment_fee
+APT0001,2025-08-31,General Medicine,Completed,Phone,600
+APT0002,2025-07-15,Cardiology,Scheduled,Walk-in,1400
+APT0003,2025-11-26,Neurology,Cancelled,Mobile App,1500
+APT0004,2025-01-01,Pediatrics,Completed,Walk-in,850
+APT0005,2025-03-25,General Medicine,Scheduled,Website,650
+APT0006,2025-02-08,Orthopedics,Cancelled,Phone,1300
+APT0007,2025-02-14,Cardiology,Scheduled,Mobile App,1250
+APT0008,2025-08-05,Neurology,Completed,Walk-in,1200
+APT0009,2025-10-04,General Medicine,Scheduled,Mobile App,500
+APT0010,2025-10-12,Dermatology,Completed,Website,1100
+APT0011,2025-11-08,Neurology,Completed,Walk-in,1450
+APT0012,2025-11-08,Neurology,Completed,Website,1250
+APT0013,2025-12-06,General Medicine,Completed,Phone,800
+APT0014,2025-12-11,General Medicine,Completed,Mobile App,750
+APT0015,2025-07-06,General Medicine,Completed,Mobile App,500
+APT0016,2025-07-15,Neurology,Completed,Website,1250
+APT0017,2025-12-12,Neurology,Completed,Mobile App,1150
+APT0018,2025-10-09,Dermatology,Completed,Phone,800
+APT0019,2025-08-10,General Medicine,Completed,Website,900
+APT0020,2025-08-24,General Medicine,Completed,Phone,850
+APT0021,2025-09-01,Pediatrics,Scheduled,Walk-in,750
+APT0022,2025-03-27,Neurology,Scheduled,Phone,1200
+APT0023,2025-04-07,Pediatrics,Completed,Website,800
+APT0024,2025-06-24,Dermatology,Completed,Website,1200
+APT0025,2025-01-21,Dermatology,Completed,Phone,1200
+APT0026,2025-09-15,Dermatology,Completed,Phone,1000
+APT0027,2025-11-24,Cardiology,Completed,Walk-in,1550
+APT0028,2025-11-18,General Medicine,Completed,Walk-in,600
+APT0029,2025-08-18,General Medicine,Completed,Website,700
+APT0030,2025-06-18,Orthopedics,Completed,Walk-in,1150
+APT0031,2025-05-26,Orthopedics,Completed,Website,1000
+APT0032,2025-03-09,Orthopedics,Scheduled,Walk-in,1100
+APT0033,2025-05-04,Dermatology,Completed,Website,1200
+APT0034,2025-10-19,Orthopedics,Cancelled,Phone,1000
+APT0035,2025-08-02,Neurology,Completed,Walk-in,1250
+APT0036,2025-10-25,Orthopedics,Completed,Phone,1300
+APT0037,2025-10-16,Dermatology,Completed,Mobile App,800
+APT0038,2025-01-20,Cardiology,Scheduled,Mobile App,1500
+APT0039,2025-02-20,Pediatrics,Completed,Phone,800
+APT0040,2025-12-19,Pediatrics,Completed,Website,750
+APT0041,2025-10-01,Orthopedics,Cancelled,Walk-in,1150
+APT0042,2025-02-06,Neurology,Completed,Website,1350
+APT0043,2025-03-14,Pediatrics,Completed,Phone,800
+APT0044,2025-12-23,Dermatology,Cancelled,Walk-in,1050
+APT0045,2025-04-01,Cardiology,Completed,Walk-in,1550
+APT0046,2025-04-02,Cardiology,Completed,Phone,1550
+APT0047,2025-05-03,General Medicine,Completed,Mobile App,500
+APT0048,2025-07-04,General Medicine,Completed,Mobile App,800
+APT0049,2025-06-01,Dermatology,Completed,Mobile App,1200
+APT0050,2025-12-24,General Medicine,Completed,Walk-in,800
+APT0051,2025-11-07,Orthopedics,No-show,Mobile App,1350
+APT0052,2025-08-24,Cardiology,No-show,Mobile App,1500
+APT0053,2025-10-03,Pediatrics,Cancelled,Walk-in,1000
+APT0054,2025-12-11,Neurology,Completed,Website,1500
+APT0055,2025-10-20,Pediatrics,Completed,Website,850
+APT0056,2025-09-13,General Medicine,Completed,Mobile App,600
+APT0057,2025-09-02,Dermatology,No-show,Mobile App,1000
+APT0058,2025-09-11,Cardiology,Completed,Phone,1400
+APT0059,2025-07-29,Pediatrics,Completed,Walk-in,850
+APT0060,2025-03-17,Dermatology,Completed,Website,1100
+APT0061,2025-07-31,Neurology,Completed,Phone,1350
+APT0062,2025-07-28,Neurology,Completed,Walk-in,1200
+APT0063,2025-03-28,Dermatology,No-show,Website,1000
+APT0064,2025-09-25,Cardiology,No-show,Phone,1400
+APT0065,2025-03-12,General Medicine,No-show,Mobile App,500
+APT0066,2025-10-12,General Medicine,Completed,Mobile App,650
+APT0067,2025-03-25,Dermatology,Cancelled,Phone,950
+APT0068,2025-04-05,General Medicine,Completed,Website,550
+APT0069,2025-07-06,Pediatrics,Completed,Mobile App,950
+APT0070,2025-02-20,Orthopedics,Completed,Mobile App,1300
+APT0071,2025-09-16,Neurology,Completed,Walk-in,1350
+APT0072,2025-11-21,Neurology,No-show,Website,1300
+APT0073,2025-01-11,Dermatology,Completed,Phone,850
+APT0074,2025-12-16,Neurology,Completed,Phone,1150
+APT0075,2025-03-08,General Medicine,Completed,Website,800
+APT0076,2025-02-13,Cardiology,No-show,Mobile App,1200
+APT0077,2025-02-27,Pediatrics,Cancelled,Website,750
+APT0078,2025-10-28,Neurology,Completed,Walk-in,1350
+APT0079,2025-08-05,Pediatrics,Completed,Phone,750
+APT0080,2025-07-20,Cardiology,Completed,Phone,1200
+APT0081,2025-12-18,General Medicine,Completed,Website,850
+APT0082,2025-11-04,Dermatology,Completed,Website,950
+APT0083,2025-04-28,Cardiology,Completed,Phone,1500
+APT0084,2025-06-12,General Medicine,Completed,Walk-in,750
+APT0085,2025-04-10,Orthopedics,Completed,Phone,1050
+APT0086,2025-04-29,General Medicine,Completed,Mobile App,900
+APT0087,2025-12-08,Neurology,Cancelled,Phone,1350
+APT0088,2025-08-03,Cardiology,Completed,Walk-in,1300
+APT0089,2025-07-05,Orthopedics,Completed,Phone,1300
+APT0090,2025-06-21,General Medicine,Completed,Phone,900
+APT0091,2025-11-03,Neurology,Completed,Walk-in,1250
+APT0092,2025-06-15,Orthopedics,Completed,Phone,1100
+APT0093,2025-06-01,General Medicine,Completed,Walk-in,500
+APT0094,2025-09-22,General Medicine,Completed,Website,900
+APT0095,2025-02-21,General Medicine,Completed,Walk-in,550
+APT0096,2025-12-11,General Medicine,Completed,Walk-in,650
+APT0097,2025-05-25,Cardiology,No-show,Mobile App,1350
+APT0098,2025-04-11,General Medicine,Completed,Mobile App,600
+APT0099,2025-09-03,Pediatrics,Scheduled,Walk-in,700
+APT0100,2025-09-05,Neurology,Completed,Walk-in,1350
+APT0101,2025-05-20,Pediatrics,Scheduled,Mobile App,750
+APT0102,2025-10-30,Orthopedics,Cancelled,Walk-in,1400
+APT0103,2025-12-04,Pediatrics,Cancelled,Phone,850
+APT0104,2025-07-24,General Medicine,Completed,Website,700
+APT0105,2025-07-19,Pediatrics,Scheduled,Walk-in,700
+APT0106,2025-12-20,Orthopedics,Completed,Phone,1100
+APT0107,2025-05-13,Neurology,Completed,Website,1200
+APT0108,2025-01-26,Neurology,Completed,Phone,1250
+APT0109,2025-03-23,Dermatology,Completed,Walk-in,1200
+APT0110,2025-09-09,General Medicine,Completed,Mobile App,600
+APT0111,2025-04-27,Neurology,No-show,Phone,1500
+APT0112,2025-07-07,Dermatology,Completed,Mobile App,1200
+APT0113,2025-02-25,Dermatology,Completed,Walk-in,850
+APT0114,2025-09-08,Orthopedics,Completed,Website,1300
+APT0115,2025-06-04,Cardiology,Scheduled,Walk-in,1450
+APT0116,2025-07-24,Cardiology,Completed,Walk-in,1600
+APT0117,2025-10-09,Neurology,Completed,Phone,1400
+APT0118,2025-03-14,Cardiology,Completed,Website,1600
+APT0119,2025-12-14,Orthopedics,Completed,Phone,1150
+APT0120,2025-06-03,Neurology,Completed,Walk-in,1500
+APT0121,2025-02-11,Pediatrics,Completed,Phone,850
+APT0122,2025-12-21,General Medicine,Completed,Website,500
+APT0123,2025-02-28,Dermatology,Completed,Mobile App,900
+APT0124,2025-09-15,Orthopedics,Completed,Phone,1150
+APT0125,2025-07-26,Cardiology,Completed,Phone,1550
+APT0126,2025-10-19,Neurology,Cancelled,Mobile App,1300
+APT0127,2025-01-06,General Medicine,Completed,Walk-in,650
+APT0128,2025-03-28,Cardiology,Scheduled,Phone,1450
+APT0129,2025-05-30,Cardiology,Completed,Phone,1500
+APT0130,2025-07-02,General Medicine,Completed,Phone,900
+APT0131,2025-09-29,Orthopedics,Scheduled,Website,1200
+APT0132,2025-11-16,Orthopedics,Completed,Website,1250
+APT0133,2025-05-03,Orthopedics,Completed,Mobile App,1050
+APT0134,2025-02-14,Cardiology,Completed,Walk-in,1450
+APT0135,2025-05-18,Cardiology,Completed,Phone,1450
+APT0136,2025-06-22,Cardiology,Completed,Phone,1550
+APT0137,2025-04-15,Dermatology,Completed,Website,1150
+APT0138,2025-09-10,Dermatology,Completed,Walk-in,1200
+APT0139,2025-07-19,Pediatrics,Completed,Mobile App,700
+APT0140,2025-10-30,Pediatrics,Completed,Walk-in,950
+APT0141,2025-03-21,Cardiology,Completed,Walk-in,1350
+APT0142,2025-04-01,General Medicine,Completed,Phone,850
+APT0143,2025-12-17,Neurology,Completed,Walk-in,1400
+APT0144,2025-04-13,Dermatology,Scheduled,Mobile App,900
+APT0145,2025-02-13,Orthopedics,Cancelled,Phone,1100
+APT0146,2025-01-23,Dermatology,Completed,Walk-in,900
+APT0147,2025-03-23,Cardiology,No-show,Walk-in,1600
+APT0148,2025-10-12,Dermatology,Completed,Walk-in,900
+APT0149,2025-05-21,Orthopedics,Completed,Mobile App,1400
+APT0150,2025-11-19,General Medicine,Completed,Walk-in,600
+APT0151,2025-10-08,General Medicine,Scheduled,Website,800
+APT0152,2025-11-04,Cardiology,Completed,Mobile App,1350
+APT0153,2025-11-19,Neurology,Cancelled,Mobile App,1100
+APT0154,2025-12-11,Cardiology,Completed,Mobile App,1500
+APT0155,2025-06-03,Orthopedics,Completed,Walk-in,1400
+APT0156,2025-02-14,Orthopedics,Completed,Phone,1050
+APT0157,2025-03-25,Neurology,Completed,Phone,1100
+APT0158,2025-03-19,Cardiology,Completed,Phone,1450
+APT0159,2025-05-15,General Medicine,Cancelled,Website,600
+APT0160,2025-08-13,Orthopedics,Cancelled,Website,1300
+APT0161,2025-07-28,General Medicine,Scheduled,Phone,550
+APT0162,2025-02-24,General Medicine,Completed,Phone,700
+APT0163,2025-09-03,Neurology,Completed,Website,1150
+APT0164,2025-07-24,Cardiology,Completed,Walk-in,1550
+APT0165,2025-12-14,Orthopedics,No-show,Walk-in,1300
+APT0166,2025-12-21,Cardiology,Completed,Mobile App,1550
+APT0167,2025-03-28,Pediatrics,Scheduled,Walk-in,800
+APT0168,2025-10-10,General Medicine,Scheduled,Mobile App,500
+APT0169,2025-01-02,Dermatology,Completed,Walk-in,1200
+APT0170,2025-06-10,Pediatrics,Scheduled,Mobile App,650
+APT0171,2025-07-31,Dermatology,Completed,Phone,1100
+APT0172,2025-01-04,General Medicine,Completed,Phone,550
+APT0173,2025-06-08,General Medicine,Completed,Website,750
+APT0174,2025-08-05,Dermatology,Completed,Website,1100
+APT0175,2025-03-11,Dermatology,Scheduled,Website,950
+APT0176,2025-05-29,Cardiology,Completed,Mobile App,1200
+APT0177,2025-07-08,Orthopedics,No-show,Phone,1150
+APT0178,2025-03-30,Neurology,Completed,Website,1150
+APT0179,2025-10-14,General Medicine,No-show,Mobile App,600
+APT0180,2025-11-18,Dermatology,Cancelled,Phone,1100
+APT0181,2025-02-21,Dermatology,Cancelled,Phone,1150
+APT0182,2025-02-28,Cardiology,Completed,Website,1200
+APT0183,2025-09-20,Pediatrics,Completed,Phone,600
+APT0184,2025-06-09,Dermatology,Completed,Walk-in,850
+APT0185,2025-06-18,Cardiology,Completed,Website,1200
+APT0186,2025-08-30,Pediatrics,Scheduled,Phone,1000
+APT0187,2025-09-04,Neurology,No-show,Mobile App,1500
+APT0188,2025-09-01,Neurology,Completed,Mobile App,1100
+APT0189,2025-08-27,General Medicine,Completed,Mobile App,850
+APT0190,2025-05-24,Orthopedics,Completed,Website,1150
+APT0191,2025-03-17,Dermatology,No-show,Website,900
+APT0192,2025-09-10,Orthopedics,No-show,Walk-in,1150
+APT0193,2025-11-02,Pediatrics,Completed,Walk-in,700
+APT0194,2025-04-02,Pediatrics,Scheduled,Walk-in,850
+APT0195,2025-12-16,Dermatology,Scheduled,Mobile App,800
+APT0196,2025-10-04,Cardiology,No-show,Mobile App,1400
+APT0197,2025-07-30,Orthopedics,Completed,Phone,1350
+APT0198,2025-08-11,Pediatrics,Completed,Website,650
+APT0199,2025-11-24,Pediatrics,Cancelled,Website,1000
+APT0200,2025-09-14,Orthopedics,Completed,Mobile App,1400
+APT0201,2025-02-01,Cardiology,Scheduled,Website,1500
+APT0202,2025-07-16,Neurology,Completed,Website,1450
+APT0203,2025-07-16,Cardiology,Completed,Website,1350
+APT0204,2025-07-24,Cardiology,Completed,Phone,1500
+APT0205,2025-10-13,Dermatology,Cancelled,Mobile App,1050
+APT0206,2025-05-06,Cardiology,Scheduled,Mobile App,1550
+APT0207,2025-11-05,Neurology,No-show,Mobile App,1200
+APT0208,2025-11-17,Cardiology,Completed,Website,1300
+APT0209,2025-08-10,Neurology,Completed,Walk-in,1500
+APT0210,2025-09-12,Orthopedics,Completed,Website,1150
+APT0211,2025-03-16,General Medicine,No-show,Walk-in,550
+APT0212,2025-12-14,General Medicine,Completed,Mobile App,650
+APT0213,2025-12-19,Orthopedics,Completed,Mobile App,1050
+APT0214,2025-01-20,Neurology,No-show,Phone,1300
+APT0215,2025-04-29,Dermatology,Completed,Walk-in,1150
+APT0216,2025-01-23,Pediatrics,Completed,Website,700
+APT0217,2025-05-23,Orthopedics,No-show,Walk-in,1100
+APT0218,2025-03-10,Neurology,Completed,Website,1150
+APT0219,2025-08-21,General Medicine,Completed,Walk-in,650
+APT0220,2025-10-18,Neurology,No-show,Phone,1150
+APT0221,2025-04-24,General Medicine,Completed,Walk-in,700
+APT0222,2025-11-18,Pediatrics,Scheduled,Mobile App,650
+APT0223,2025-12-21,Dermatology,Completed,Mobile App,900
+APT0224,2025-10-26,Neurology,Completed,Website,1150
+APT0225,2025-05-18,Neurology,Completed,Mobile App,1250
+APT0226,2025-06-15,Neurology,Completed,Walk-in,1200
+APT0227,2025-12-17,Pediatrics,Completed,Mobile App,800
+APT0228,2025-06-07,General Medicine,Scheduled,Walk-in,700
+APT0229,2025-09-11,Dermatology,Completed,Mobile App,1200
+APT0230,2025-04-28,Dermatology,Completed,Phone,800
+APT0231,2025-01-06,Orthopedics,No-show,Website,1350
+APT0232,2025-08-23,Dermatology,Completed,Website,1000
+APT0233,2025-10-05,Dermatology,No-show,Walk-in,1100
+APT0234,2025-08-01,Neurology,Completed,Phone,1350
+APT0235,2025-08-25,Pediatrics,Completed,Phone,1000
+APT0236,2025-01-07,Neurology,Scheduled,Phone,1450
+APT0237,2025-01-14,General Medicine,Completed,Mobile App,800
+APT0238,2025-11-28,Orthopedics,Cancelled,Phone,1100
+APT0239,2025-03-15,Pediatrics,Completed,Phone,650
+APT0240,2025-09-17,Orthopedics,Completed,Mobile App,1200
+APT0241,2025-10-30,General Medicine,Completed,Website,550
+APT0242,2025-04-25,Orthopedics,No-show,Walk-in,1350
+APT0243,2025-05-12,Pediatrics,Completed,Walk-in,950
+APT0244,2025-05-24,Neurology,Completed,Mobile App,1500
+APT0245,2025-02-24,Orthopedics,Completed,Phone,1400
+APT0246,2025-02-13,Dermatology,Completed,Website,1100
+APT0247,2025-09-02,Orthopedics,Completed,Mobile App,1350
+APT0248,2025-09-11,Neurology,Completed,Walk-in,1250
+APT0249,2025-05-04,Dermatology,Cancelled,Walk-in,1000
+APT0250,2025-11-08,Pediatrics,Completed,Phone,1000
+APT0251,2025-03-04,Pediatrics,Completed,Phone,600
+APT0252,2025-12-29,Dermatology,Completed,Phone,850
+APT0253,2025-03-26,Orthopedics,Scheduled,Mobile App,1400
+APT0254,2025-12-06,Cardiology,Completed,Walk-in,1350
+APT0255,2025-10-10,General Medicine,Cancelled,Website,700
+APT0256,2025-01-03,Neurology,Completed,Mobile App,1500
+APT0257,2025-01-06,General Medicine,Cancelled,Phone,500
+APT0258,2025-12-05,Cardiology,Scheduled,Walk-in,1550
+APT0259,2025-09-10,Cardiology,Completed,Walk-in,1600
+APT0260,2025-05-09,Neurology,Completed,Website,1500
+APT0261,2025-08-13,Orthopedics,Completed,Walk-in,1400
+APT0262,2025-07-29,Pediatrics,Scheduled,Phone,1000
+APT0263,2025-06-23,Orthopedics,Scheduled,Mobile App,1400
+APT0264,2025-11-06,Cardiology,Completed,Mobile App,1200
+APT0265,2025-05-14,Orthopedics,Completed,Website,1200
+APT0266,2025-03-22,Cardiology,Completed,Website,1300
+APT0267,2025-05-09,Neurology,Completed,Walk-in,1350
+APT0268,2025-12-09,Orthopedics,Completed,Phone,1050
+APT0269,2025-09-18,Dermatology,Completed,Walk-in,1200
+APT0270,2025-02-07,Orthopedics,Completed,Phone,1400
+APT0271,2025-10-17,Dermatology,Scheduled,Phone,1100
+APT0272,2025-01-27,Neurology,Cancelled,Website,1500
+APT0273,2025-12-09,Neurology,Completed,Phone,1150
+APT0274,2025-01-06,General Medicine,Completed,Phone,700
+APT0275,2025-05-14,Pediatrics,Cancelled,Website,800
+APT0276,2025-12-05,Dermatology,Completed,Phone,1200
+APT0277,2025-06-02,Neurology,Completed,Phone,1350
+APT0278,2025-02-21,General Medicine,Completed,Walk-in,550
+APT0279,2025-12-28,Cardiology,Completed,Walk-in,1200
+APT0280,2025-02-02,Orthopedics,Completed,Website,1400
+APT0281,2025-06-12,Pediatrics,Cancelled,Phone,650
+APT0282,2025-03-06,Neurology,Scheduled,Walk-in,1350
+APT0283,2025-09-01,Neurology,Cancelled,Mobile App,1400
+APT0284,2025-01-13,Orthopedics,Completed,Website,1150
+APT0285,2025-02-07,General Medicine,Completed,Website,550
+APT0286,2025-06-07,Neurology,Completed,Mobile App,1150
+APT0287,2025-05-14,Neurology,Completed,Walk-in,1100
+APT0288,2025-04-03,General Medicine,Completed,Mobile App,900
+APT0289,2025-10-24,General Medicine,Completed,Phone,600
+APT0290,2025-11-06,Dermatology,Completed,Phone,950
+APT0291,2025-10-17,Dermatology,Completed,Walk-in,1200
+APT0292,2025-02-22,Cardiology,Completed,Website,1300
+APT0293,2025-09-11,Orthopedics,Completed,Phone,1350
+APT0294,2025-09-15,General Medicine,No-show,Phone,650
+APT0295,2025-02-22,Cardiology,Scheduled,Mobile App,1600
+APT0296,2025-04-06,Orthopedics,Completed,Phone,1300
+APT0297,2025-01-03,Neurology,Completed,Website,1450
+APT0298,2025-07-06,Dermatology,Completed,Phone,1100
+APT0299,2025-03-12,Dermatology,Completed,Walk-in,900
+APT0300,2025-11-19,Orthopedics,Cancelled,Mobile App,1250
+APT0301,2025-06-08,Pediatrics,Completed,Website,1000
+APT0302,2025-12-29,General Medicine,Completed,Website,750
+APT0303,2025-12-18,Cardiology,Completed,Mobile App,1450
+APT0304,2025-12-31,General Medicine,Completed,Phone,650
+APT0305,2025-04-13,Dermatology,Scheduled,Walk-in,1000
+APT0306,2025-02-26,Dermatology,Cancelled,Walk-in,900
+APT0307,2025-09-19,Orthopedics,Scheduled,Mobile App,1400
+APT0308,2025-07-19,Neurology,Completed,Mobile App,1450
+APT0309,2025-03-15,Cardiology,Completed,Mobile App,1200
+APT0310,2025-11-21,General Medicine,Completed,Walk-in,850
+APT0311,2025-03-26,General Medicine,Completed,Website,700
+APT0312,2025-12-05,Cardiology,Completed,Mobile App,1250
+APT0313,2025-06-04,Orthopedics,Completed,Website,1350
+APT0314,2025-07-19,General Medicine,Completed,Website,900
+APT0315,2025-06-06,General Medicine,Completed,Walk-in,600
+APT0316,2025-01-05,General Medicine,Completed,Mobile App,650
+APT0317,2025-09-10,Dermatology,Completed,Website,1150
+APT0318,2025-12-25,Orthopedics,Completed,Website,1150
+APT0319,2025-07-16,Dermatology,No-show,Website,1200
+APT0320,2025-03-25,Dermatology,Completed,Website,850
+APT0321,2025-08-25,Dermatology,Completed,Mobile App,1100
+APT0322,2025-12-31,Cardiology,Completed,Mobile App,1450
+APT0323,2025-06-20,Dermatology,Completed,Website,1200
+APT0324,2025-03-31,General Medicine,Scheduled,Phone,800
+APT0325,2025-05-12,Dermatology,Cancelled,Mobile App,800
+APT0326,2025-04-24,Dermatology,Completed,Mobile App,1000
+APT0327,2025-02-15,General Medicine,Completed,Website,900
+APT0328,2025-11-28,Pediatrics,Cancelled,Website,850
+APT0329,2025-09-15,Pediatrics,Completed,Walk-in,700
+APT0330,2025-02-17,General Medicine,Completed,Walk-in,550
+APT0331,2025-06-07,Dermatology,Completed,Phone,1000
+APT0332,2025-08-14,Dermatology,Completed,Website,900
+APT0333,2025-09-26,Cardiology,Cancelled,Walk-in,1500
+APT0334,2025-04-02,Cardiology,Completed,Website,1350
+APT0335,2025-04-21,General Medicine,Completed,Phone,900
+APT0336,2025-07-12,General Medicine,No-show,Website,600
+APT0337,2025-01-12,Orthopedics,Completed,Phone,1350
+APT0338,2025-02-13,Dermatology,Scheduled,Mobile App,850
+APT0339,2025-09-19,General Medicine,Completed,Phone,700
+APT0340,2025-07-20,Neurology,Completed,Phone,1250
+APT0341,2025-08-07,Pediatrics,Completed,Mobile App,850
+APT0342,2025-12-23,Orthopedics,Completed,Walk-in,1000
+APT0343,2025-04-02,Cardiology,Completed,Mobile App,1300
+APT0344,2025-02-06,Orthopedics,Completed,Website,1000
+APT0345,2025-07-31,General Medicine,Scheduled,Website,750
+APT0346,2025-03-13,Dermatology,Completed,Phone,900
+APT0347,2025-02-16,General Medicine,Scheduled,Website,700
+APT0348,2025-04-03,General Medicine,Completed,Website,850
+APT0349,2025-07-16,Pediatrics,Completed,Walk-in,950
+APT0350,2025-11-14,General Medicine,Completed,Phone,600
+APT0351,2025-06-03,Pediatrics,Completed,Mobile App,850
+APT0352,2025-02-06,Cardiology,Completed,Phone,1450
+APT0353,2025-09-08,Dermatology,Completed,Mobile App,1100
+APT0354,2025-05-12,Pediatrics,Completed,Mobile App,800
+APT0355,2025-09-19,General Medicine,Cancelled,Phone,750
+APT0356,2025-05-09,Pediatrics,Completed,Website,950
+APT0357,2025-06-24,Dermatology,Cancelled,Phone,1100
+APT0358,2025-12-18,Orthopedics,Scheduled,Phone,1000
+APT0359,2025-08-04,General Medicine,Completed,Phone,900
+APT0360,2025-10-11,Dermatology,Completed,Mobile App,1100
+APT0361,2025-11-28,Orthopedics,Completed,Website,1400
+APT0362,2025-05-04,Pediatrics,Completed,Website,950
+APT0363,2025-02-10,Dermatology,Scheduled,Website,1200
+APT0364,2025-06-07,General Medicine,Completed,Website,500
+APT0365,2025-04-17,Orthopedics,No-show,Website,1350
+APT0366,2025-02-20,General Medicine,Completed,Phone,700
+APT0367,2025-12-14,Neurology,Completed,Phone,1200
+APT0368,2025-04-24,Neurology,Completed,Website,1450
+APT0369,2025-07-09,General Medicine,Completed,Mobile App,650
+APT0370,2025-07-27,Orthopedics,Scheduled,Website,1150
+APT0371,2025-06-30,Dermatology,Completed,Walk-in,850
+APT0372,2025-03-12,General Medicine,Completed,Mobile App,650
+APT0373,2025-07-23,Orthopedics,Completed,Mobile App,1100
+APT0374,2025-07-10,Pediatrics,Completed,Mobile App,1000
+APT0375,2025-02-28,Pediatrics,Completed,Walk-in,800
+APT0376,2025-08-29,Cardiology,Completed,Website,1350
+APT0377,2025-10-15,Orthopedics,Completed,Mobile App,1150
+APT0378,2025-04-16,General Medicine,Completed,Website,600
+APT0379,2025-07-07,General Medicine,No-show,Website,900
+APT0380,2025-02-02,Pediatrics,Completed,Walk-in,1000
+APT0381,2025-12-31,General Medicine,Completed,Phone,900
+APT0382,2025-11-20,Orthopedics,Completed,Walk-in,1100
+APT0383,2025-07-31,General Medicine,Completed,Walk-in,900
+APT0384,2025-10-25,Neurology,Completed,Walk-in,1400
+APT0385,2025-01-18,General Medicine,Completed,Mobile App,900
+APT0386,2025-11-07,General Medicine,Completed,Mobile App,500
+APT0387,2025-02-24,Cardiology,Completed,Mobile App,1500
+APT0388,2025-07-09,Cardiology,Cancelled,Mobile App,1400
+APT0389,2025-07-25,Cardiology,Completed,Phone,1350
+APT0390,2025-09-06,Pediatrics,Completed,Website,700
+APT0391,2025-02-13,Dermatology,Completed,Mobile App,1150
+APT0392,2025-07-31,Dermatology,Completed,Mobile App,1100
+APT0393,2025-02-07,Dermatology,Completed,Website,1000
+APT0394,2025-03-14,Orthopedics,Completed,Phone,1300
+APT0395,2025-04-11,Orthopedics,Completed,Walk-in,1350
+APT0396,2025-07-14,Neurology,No-show,Walk-in,1200
+APT0397,2025-05-07,Cardiology,Completed,Mobile App,1450
+APT0398,2025-02-05,General Medicine,Completed,Website,550
+APT0399,2025-08-19,General Medicine,Completed,Website,750
+APT0400,2025-12-01,Dermatology,Completed,Walk-in,1050
+APT0401,2025-09-15,General Medicine,Scheduled,Walk-in,750
+APT0402,2025-02-16,Pediatrics,No-show,Phone,850
+APT0403,2025-01-11,General Medicine,Scheduled,Walk-in,550
+APT0404,2025-06-23,Dermatology,Scheduled,Walk-in,950
+APT0405,2025-09-22,Orthopedics,Completed,Website,1100
+APT0406,2025-05-25,Pediatrics,Scheduled,Phone,1000
+APT0407,2025-09-06,Cardiology,Completed,Walk-in,1250
+APT0408,2025-11-01,Dermatology,Completed,Website,850
+APT0409,2025-04-16,General Medicine,Completed,Phone,850
+APT0410,2025-09-05,General Medicine,Completed,Mobile App,650
+APT0411,2025-06-22,General Medicine,No-show,Website,750
+APT0412,2025-12-08,Neurology,Completed,Mobile App,1150
+APT0413,2025-03-28,Cardiology,Cancelled,Mobile App,1400
+APT0414,2025-12-09,Orthopedics,Scheduled,Mobile App,1000
+APT0415,2025-03-17,General Medicine,Cancelled,Website,850
+APT0416,2025-07-19,Pediatrics,Completed,Website,800
+APT0417,2025-01-19,Dermatology,Completed,Walk-in,900
+APT0418,2025-09-07,Pediatrics,Completed,Phone,1000
+APT0419,2025-06-09,Pediatrics,Completed,Walk-in,900
+APT0420,2025-07-01,Cardiology,Completed,Website,1600
+APT0421,2025-10-14,Cardiology,Completed,Website,1400
+APT0422,2025-10-20,Dermatology,Completed,Mobile App,850
+APT0423,2025-01-26,Pediatrics,Completed,Walk-in,950
+APT0424,2025-05-12,Pediatrics,Completed,Walk-in,650
+APT0425,2025-12-04,Cardiology,Completed,Mobile App,1350
+APT0426,2025-09-02,General Medicine,Completed,Phone,750
+APT0427,2025-07-19,General Medicine,Completed,Walk-in,850
+APT0428,2025-03-14,Neurology,Completed,Walk-in,1300
+APT0429,2025-02-04,Dermatology,Completed,Website,800
+APT0430,2025-09-12,Pediatrics,Completed,Mobile App,950
+APT0431,2025-09-03,Cardiology,Completed,Phone,1250
+APT0432,2025-01-13,General Medicine,Scheduled,Mobile App,700
+APT0433,2025-12-21,Cardiology,Cancelled,Mobile App,1200
+APT0434,2025-11-06,Cardiology,Completed,Phone,1250
+APT0435,2025-02-03,General Medicine,No-show,Phone,550
+APT0436,2025-01-15,General Medicine,Completed,Website,600
+APT0437,2025-02-02,Dermatology,Scheduled,Website,900
+APT0438,2025-06-15,General Medicine,Completed,Phone,700
+APT0439,2025-04-27,Dermatology,Completed,Phone,1150
+APT0440,2025-10-31,Neurology,Completed,Mobile App,1500
+APT0441,2025-09-18,Neurology,Completed,Walk-in,1150
+APT0442,2025-02-17,Dermatology,Completed,Website,900
+APT0443,2025-11-05,General Medicine,Completed,Website,700
+APT0444,2025-05-12,Orthopedics,Completed,Phone,1100
+APT0445,2025-10-09,Orthopedics,Completed,Mobile App,1100
+APT0446,2025-12-25,General Medicine,Cancelled,Phone,700
+APT0447,2025-04-17,Pediatrics,Cancelled,Mobile App,650
+APT0448,2025-10-23,Orthopedics,Completed,Mobile App,1000
+APT0449,2025-03-01,Neurology,Cancelled,Mobile App,1450
+APT0450,2025-07-21,Pediatrics,Completed,Phone,850
+APT0451,2025-12-27,Neurology,Completed,Phone,1400
+APT0452,2025-02-22,Neurology,Completed,Mobile App,1150
+APT0453,2025-05-13,Cardiology,Completed,Walk-in,1300
+APT0454,2025-04-23,Neurology,Completed,Phone,1250
+APT0455,2025-12-27,Orthopedics,Completed,Walk-in,1250
+APT0456,2025-02-02,General Medicine,No-show,Phone,700
+APT0457,2025-03-21,Pediatrics,Cancelled,Website,1000
+APT0458,2025-12-02,Orthopedics,Completed,Website,1050
+APT0459,2025-07-02,Dermatology,Scheduled,Website,900
+APT0460,2025-05-12,General Medicine,Completed,Walk-in,750
+APT0461,2025-12-27,Pediatrics,Completed,Website,750
+APT0462,2025-11-08,General Medicine,Completed,Phone,650
+APT0463,2025-08-04,General Medicine,Scheduled,Mobile App,600
+APT0464,2025-03-05,Cardiology,Completed,Website,1400
+APT0465,2025-12-21,Pediatrics,Completed,Website,950
+APT0466,2025-06-14,Orthopedics,Scheduled,Phone,1100
+APT0467,2025-07-08,Cardiology,No-show,Phone,1400
+APT0468,2025-11-09,Orthopedics,Completed,Website,1250
+APT0469,2025-07-03,General Medicine,Completed,Phone,800
+APT0470,2025-10-12,Orthopedics,Scheduled,Phone,1200
+APT0471,2025-07-10,Cardiology,Completed,Walk-in,1250
+APT0472,2025-05-25,Orthopedics,Cancelled,Website,1000
+APT0473,2025-05-27,Pediatrics,Completed,Walk-in,750
+APT0474,2025-12-06,Dermatology,Completed,Phone,900
+APT0475,2025-11-27,Dermatology,Completed,Mobile App,1000
+APT0476,2025-05-09,Orthopedics,Completed,Phone,1350
+APT0477,2025-08-18,Pediatrics,Scheduled,Mobile App,650
+APT0478,2025-05-07,Cardiology,Completed,Phone,1450
+APT0479,2025-07-29,General Medicine,Scheduled,Mobile App,600
+APT0480,2025-06-26,Cardiology,Completed,Mobile App,1300
+APT0481,2025-07-07,Dermatology,Completed,Website,850
+APT0482,2025-11-02,Neurology,Completed,Mobile App,1350
+APT0483,2025-07-02,Orthopedics,Cancelled,Phone,1400
+APT0484,2025-06-25,Orthopedics,Completed,Website,1200
+APT0485,2025-10-15,General Medicine,Completed,Website,500
+APT0486,2025-08-01,General Medicine,Completed,Mobile App,750
+APT0487,2025-05-30,Orthopedics,Completed,Website,1400
+APT0488,2025-02-27,General Medicine,Completed,Walk-in,700
+APT0489,2025-02-25,Orthopedics,Completed,Website,1350
+APT0490,2025-02-25,Neurology,Completed,Phone,1250
+APT0491,2025-04-25,Cardiology,Completed,Website,1350
+APT0492,2025-06-18,Cardiology,Completed,Website,1300
+APT0493,2025-08-03,Neurology,Scheduled,Phone,1450
+APT0494,2025-01-22,Orthopedics,Cancelled,Website,1400
+APT0495,2025-10-19,General Medicine,Cancelled,Walk-in,500
+APT0496,2025-02-05,Neurology,Cancelled,Phone,1500
+APT0497,2025-03-13,Cardiology,Cancelled,Mobile App,1350
+APT0498,2025-05-07,Dermatology,Completed,Phone,1150
+APT0499,2025-07-16,General Medicine,Scheduled,Walk-in,650
+APT0500,2025-02-13,Neurology,Completed,Mobile App,1200
+APT0501,2025-11-18,Cardiology,Completed,Walk-in,1450
+APT0502,2025-03-20,Pediatrics,Scheduled,Phone,600
+APT0503,2025-04-19,Cardiology,Completed,Website,1300
+APT0504,2025-03-11,Dermatology,Completed,Mobile App,1100
+APT0505,2025-10-21,Pediatrics,Completed,Walk-in,900
+APT0506,2025-06-14,Neurology,No-show,Mobile App,1350
+APT0507,2025-12-19,Orthopedics,Scheduled,Mobile App,1150
+APT0508,2025-12-29,Neurology,Completed,Website,1250
+APT0509,2025-02-16,Dermatology,Completed,Mobile App,1000
+APT0510,2025-02-11,Cardiology,Completed,Walk-in,1600
+APT0511,2025-06-13,Orthopedics,Completed,Phone,1350
+APT0512,2025-10-02,Dermatology,Completed,Phone,1150
+APT0513,2025-10-17,Neurology,Completed,Walk-in,1200
+APT0514,2025-07-29,Dermatology,Completed,Phone,900
+APT0515,2025-03-22,Cardiology,Completed,Phone,1350
+APT0516,2025-01-30,Pediatrics,Scheduled,Walk-in,1000
+APT0517,2025-03-01,Dermatology,Completed,Mobile App,1150
+APT0518,2025-12-24,Cardiology,Scheduled,Mobile App,1350
+APT0519,2025-05-18,Neurology,Completed,Phone,1150
+APT0520,2025-06-17,Dermatology,Completed,Website,950
+APT0521,2025-08-06,Pediatrics,No-show,Walk-in,850
+APT0522,2025-12-19,Cardiology,No-show,Mobile App,1450
+APT0523,2025-11-20,Orthopedics,Completed,Website,1350
+APT0524,2025-02-10,Cardiology,Completed,Website,1400
+APT0525,2025-08-06,Dermatology,Completed,Walk-in,950
+APT0526,2025-05-27,Pediatrics,Cancelled,Website,950
+APT0527,2025-10-16,Cardiology,Completed,Walk-in,1350
+APT0528,2025-01-29,Neurology,Completed,Mobile App,1400
+APT0529,2025-10-20,Neurology,Cancelled,Website,1400
+APT0530,2025-12-22,Neurology,No-show,Walk-in,1500
+APT0531,2025-08-19,General Medicine,Completed,Website,600
+APT0532,2025-04-19,Pediatrics,Completed,Mobile App,950
+APT0533,2025-02-09,Dermatology,Scheduled,Walk-in,1000
+APT0534,2025-01-30,Neurology,Completed,Mobile App,1350
+APT0535,2025-10-22,Neurology,Completed,Mobile App,1300
+APT0536,2025-08-08,Orthopedics,Completed,Website,1200
+APT0537,2025-07-28,Pediatrics,Completed,Walk-in,950
+APT0538,2025-04-13,Orthopedics,Scheduled,Mobile App,1350
+APT0539,2025-01-01,Cardiology,Completed,Walk-in,1250
+APT0540,2025-08-05,General Medicine,Completed,Walk-in,800
+APT0541,2025-10-03,Neurology,Completed,Mobile App,1300
+APT0542,2025-05-24,Orthopedics,Cancelled,Walk-in,1150
+APT0543,2025-03-27,Orthopedics,Cancelled,Website,1150
+APT0544,2025-02-24,Dermatology,Completed,Walk-in,850
+APT0545,2025-04-21,Neurology,Completed,Mobile App,1150
+APT0546,2025-02-11,Pediatrics,No-show,Phone,950
+APT0547,2025-01-11,Cardiology,Completed,Mobile App,1400
+APT0548,2025-11-24,Neurology,Completed,Website,1450
+APT0549,2025-05-28,Neurology,Completed,Website,1350
+APT0550,2025-03-24,Orthopedics,Completed,Phone,1200
+APT0551,2025-09-06,Cardiology,Scheduled,Walk-in,1500
+APT0552,2025-02-12,Pediatrics,Completed,Website,700
+APT0553,2025-11-20,Cardiology,Cancelled,Mobile App,1450
+APT0554,2025-05-27,General Medicine,Completed,Mobile App,850
+APT0555,2025-10-13,Pediatrics,Completed,Mobile App,650
+APT0556,2025-05-07,Neurology,Scheduled,Walk-in,1200
+APT0557,2025-02-03,Pediatrics,Scheduled,Phone,700
+APT0558,2025-06-24,Orthopedics,No-show,Phone,1250
+APT0559,2025-08-16,Pediatrics,Cancelled,Walk-in,800
+APT0560,2025-02-03,Dermatology,Completed,Walk-in,1200
+APT0561,2025-01-22,Cardiology,Completed,Phone,1300
+APT0562,2025-09-07,Dermatology,Completed,Phone,1100
+APT0563,2025-05-13,Orthopedics,Completed,Website,1100
+APT0564,2025-02-26,Pediatrics,Cancelled,Walk-in,750
+APT0565,2025-03-30,Pediatrics,Completed,Mobile App,650
+APT0566,2025-10-27,Orthopedics,Completed,Phone,1300
+APT0567,2025-05-11,Pediatrics,Completed,Website,800
+APT0568,2025-12-17,Pediatrics,Completed,Website,950
+APT0569,2025-07-30,Orthopedics,Completed,Walk-in,1200
+APT0570,2025-09-13,Dermatology,No-show,Phone,1150
+APT0571,2025-02-25,General Medicine,Completed,Walk-in,550
+APT0572,2025-07-26,Pediatrics,Completed,Phone,900
+APT0573,2025-07-25,General Medicine,Completed,Website,650
+APT0574,2025-10-09,Dermatology,No-show,Phone,1000
+APT0575,2025-10-11,Neurology,Completed,Mobile App,1100
+APT0576,2025-01-23,Pediatrics,Completed,Mobile App,950
+APT0577,2025-09-10,Pediatrics,Cancelled,Walk-in,950
+APT0578,2025-03-02,Cardiology,Cancelled,Walk-in,1250
+APT0579,2025-11-17,General Medicine,Completed,Walk-in,900
+APT0580,2025-11-19,Pediatrics,Cancelled,Website,900
+APT0581,2025-11-01,General Medicine,Completed,Website,500
+APT0582,2025-02-05,Cardiology,No-show,Walk-in,1300
+APT0583,2025-05-20,Neurology,Completed,Walk-in,1500
+APT0584,2025-06-04,General Medicine,Completed,Phone,650
+APT0585,2025-02-05,Neurology,Scheduled,Walk-in,1400
+APT0586,2025-12-21,Orthopedics,Completed,Walk-in,1200
+APT0587,2025-06-17,General Medicine,Completed,Mobile App,750
+APT0588,2025-07-11,General Medicine,Completed,Walk-in,900
+APT0589,2025-01-30,Pediatrics,Completed,Phone,650
+APT0590,2025-08-25,Cardiology,No-show,Phone,1200
+APT0591,2025-11-12,Neurology,Completed,Walk-in,1200
+APT0592,2025-05-10,Dermatology,Cancelled,Walk-in,950
+APT0593,2025-11-28,Cardiology,Completed,Website,1300
+APT0594,2025-12-14,Dermatology,Completed,Phone,800
+APT0595,2025-03-29,General Medicine,Completed,Walk-in,800
+APT0596,2025-12-22,Cardiology,Cancelled,Phone,1500
+APT0597,2025-01-06,Dermatology,Completed,Phone,850
+APT0598,2025-07-21,General Medicine,Completed,Mobile App,850
+APT0599,2025-01-05,Pediatrics,Scheduled,Mobile App,950
+APT0600,2025-06-13,Cardiology,Completed,Phone,1500
+APT0601,2025-05-26,Pediatrics,Completed,Website,1000
+APT0602,2025-02-23,General Medicine,Completed,Mobile App,700
+APT0603,2025-03-24,Dermatology,Completed,Walk-in,1100
+APT0604,2025-10-04,Cardiology,Completed,Website,1250
+APT0605,2025-02-09,General Medicine,Completed,Website,800
+APT0606,2025-05-03,Neurology,Completed,Phone,1500
+APT0607,2025-03-25,Cardiology,Cancelled,Phone,1250
+APT0608,2025-01-10,Pediatrics,Completed,Walk-in,600
+APT0609,2025-03-31,Neurology,Cancelled,Mobile App,1400
+APT0610,2025-01-16,Cardiology,Completed,Walk-in,1550
+APT0611,2025-06-24,General Medicine,Completed,Website,850
+APT0612,2025-12-01,Pediatrics,Completed,Website,1000
+APT0613,2025-01-05,Dermatology,Scheduled,Walk-in,1100
+APT0614,2025-07-26,Neurology,Completed,Phone,1250
+APT0615,2025-05-06,Orthopedics,Completed,Website,1000
+APT0616,2025-02-11,Dermatology,Completed,Mobile App,950
+APT0617,2025-05-09,Pediatrics,Cancelled,Walk-in,950
+APT0618,2025-05-06,Dermatology,Completed,Mobile App,800
+APT0619,2025-05-21,Orthopedics,Completed,Website,1000
+APT0620,2025-09-20,Neurology,Scheduled,Phone,1500
+APT0621,2025-05-29,General Medicine,Cancelled,Phone,500
+APT0622,2025-06-07,Orthopedics,Completed,Phone,1350
+APT0623,2025-04-20,Orthopedics,Completed,Mobile App,1400
+APT0624,2025-12-25,Neurology,Cancelled,Walk-in,1100
+APT0625,2025-01-06,Neurology,Completed,Website,1250
+APT0626,2025-02-20,Orthopedics,No-show,Website,1150
+APT0627,2025-05-04,Orthopedics,Completed,Phone,1350
+APT0628,2025-02-21,Pediatrics,Completed,Website,600
+APT0629,2025-10-26,Orthopedics,Completed,Phone,1150
+APT0630,2025-06-05,Cardiology,Cancelled,Website,1450
+APT0631,2025-07-26,Neurology,Completed,Walk-in,1300
+APT0632,2025-10-27,General Medicine,Scheduled,Website,900
+APT0633,2025-02-02,Orthopedics,No-show,Website,1300
+APT0634,2025-06-19,Orthopedics,Completed,Walk-in,1250
+APT0635,2025-01-02,General Medicine,Completed,Walk-in,500
+APT0636,2025-01-29,General Medicine,Completed,Mobile App,800
+APT0637,2025-03-20,General Medicine,Completed,Mobile App,750
+APT0638,2025-06-22,Orthopedics,Completed,Phone,1400
+APT0639,2025-01-01,Neurology,Completed,Walk-in,1450
+APT0640,2025-02-16,Dermatology,Completed,Mobile App,1100
+APT0641,2025-12-11,Pediatrics,Completed,Mobile App,1000
+APT0642,2025-05-15,Pediatrics,Completed,Mobile App,650
+APT0643,2025-04-12,Neurology,Completed,Mobile App,1350
+APT0644,2025-08-27,Neurology,Completed,Walk-in,1150
+APT0645,2025-11-02,General Medicine,Completed,Phone,650
+APT0646,2025-01-26,Dermatology,Scheduled,Walk-in,900
+APT0647,2025-02-26,General Medicine,Completed,Phone,750
+APT0648,2025-02-03,Dermatology,Completed,Phone,1050
+APT0649,2025-03-31,Neurology,Completed,Mobile App,1200
+APT0650,2025-04-14,Orthopedics,Completed,Mobile App,1200
+APT0651,2025-07-05,Dermatology,Completed,Mobile App,950
+APT0652,2025-04-15,General Medicine,Completed,Mobile App,800
+APT0653,2025-05-18,Pediatrics,Completed,Mobile App,600
+APT0654,2025-09-26,Pediatrics,Completed,Phone,600
+APT0655,2025-02-21,General Medicine,Completed,Phone,550
+APT0656,2025-12-26,General Medicine,Completed,Walk-in,750
+APT0657,2025-10-06,Cardiology,Completed,Phone,1450
+APT0658,2025-09-05,Cardiology,Completed,Mobile App,1550
+APT0659,2025-06-02,Dermatology,Completed,Mobile App,1100
+APT0660,2025-08-05,Cardiology,Completed,Phone,1600
+APT0661,2025-02-25,Cardiology,Scheduled,Website,1350
+APT0662,2025-10-26,Neurology,Completed,Phone,1450
+APT0663,2025-10-11,Dermatology,Completed,Phone,1200
+APT0664,2025-05-29,Pediatrics,Completed,Walk-in,750
+APT0665,2025-08-10,Dermatology,Completed,Phone,1050
+APT0666,2025-09-11,Orthopedics,Completed,Mobile App,1350
+APT0667,2025-04-20,Cardiology,Completed,Website,1400
+APT0668,2025-03-13,Dermatology,No-show,Mobile App,1050
+APT0669,2025-05-29,Pediatrics,Completed,Mobile App,950
+APT0670,2025-12-29,Orthopedics,Completed,Phone,1100
+APT0671,2025-10-03,Dermatology,No-show,Phone,850
+APT0672,2025-08-26,Neurology,Completed,Website,1450
+APT0673,2025-08-26,Neurology,Completed,Mobile App,1350
+APT0674,2025-11-30,Orthopedics,Completed,Mobile App,1050
+APT0675,2025-04-06,General Medicine,No-show,Website,500
+APT0676,2025-12-23,Neurology,Completed,Phone,1200
+APT0677,2025-03-14,Cardiology,Scheduled,Website,1350
+APT0678,2025-06-30,Neurology,Completed,Walk-in,1450
+APT0679,2025-08-31,Orthopedics,Cancelled,Mobile App,1150
+APT0680,2025-04-03,Orthopedics,Completed,Walk-in,1050
+APT0681,2025-09-21,General Medicine,Completed,Mobile App,700
+APT0682,2025-02-14,Neurology,Completed,Website,1100
+APT0683,2025-04-05,Dermatology,Scheduled,Phone,1100
+APT0684,2025-07-03,Dermatology,Completed,Phone,850
+APT0685,2025-10-30,General Medicine,Completed,Walk-in,550
+APT0686,2025-02-24,General Medicine,Completed,Phone,650
+APT0687,2025-08-19,Pediatrics,Completed,Mobile App,850
+APT0688,2025-01-10,Neurology,Cancelled,Phone,1200
+APT0689,2025-06-08,Neurology,Completed,Mobile App,1250
+APT0690,2025-11-20,Dermatology,Completed,Mobile App,900
+APT0691,2025-11-28,General Medicine,Completed,Phone,700
+APT0692,2025-09-21,Neurology,Completed,Mobile App,1250
+APT0693,2025-03-10,Pediatrics,Completed,Website,950
+APT0694,2025-07-09,Neurology,Completed,Website,1250
+APT0695,2025-09-14,Dermatology,Scheduled,Phone,1200
+APT0696,2025-04-25,Dermatology,Completed,Mobile App,1200
+APT0697,2025-05-03,Neurology,Completed,Website,1300
+APT0698,2025-11-22,Cardiology,Cancelled,Mobile App,1200
+APT0699,2025-12-11,Cardiology,Scheduled,Phone,1450
+APT0700,2025-07-16,Dermatology,No-show,Phone,1000
+APT0701,2025-02-11,Orthopedics,Completed,Website,1250
+APT0702,2025-03-24,General Medicine,Completed,Website,500
+APT0703,2025-12-02,General Medicine,Cancelled,Walk-in,650
+APT0704,2025-08-29,Neurology,Completed,Phone,1200
+APT0705,2025-05-30,Pediatrics,Completed,Phone,850
+APT0706,2025-04-07,Orthopedics,No-show,Website,1200
+APT0707,2025-07-17,Neurology,Completed,Walk-in,1100
+APT0708,2025-02-21,Dermatology,Completed,Website,1050
+APT0709,2025-11-18,General Medicine,Completed,Website,800
+APT0710,2025-12-13,Orthopedics,Completed,Phone,1000
+APT0711,2025-11-22,Neurology,Completed,Phone,1450
+APT0712,2025-02-23,Cardiology,Completed,Phone,1250
+APT0713,2025-09-03,General Medicine,Completed,Phone,500
+APT0714,2025-05-16,Pediatrics,Completed,Mobile App,950
+APT0715,2025-04-08,Dermatology,Completed,Mobile App,800
+APT0716,2025-04-19,Dermatology,Completed,Mobile App,950
+APT0717,2025-05-09,Cardiology,Completed,Phone,1250
+APT0718,2025-07-10,General Medicine,Completed,Mobile App,850
+APT0719,2025-04-22,Neurology,Completed,Website,1350
+APT0720,2025-05-21,Dermatology,Completed,Mobile App,1050
+APT0721,2025-01-20,Pediatrics,Scheduled,Website,800
+APT0722,2025-02-27,Cardiology,Completed,Mobile App,1400
+APT0723,2025-12-21,Cardiology,Scheduled,Walk-in,1400
+APT0724,2025-10-21,Dermatology,Completed,Website,850
+APT0725,2025-09-17,Dermatology,No-show,Mobile App,800
+APT0726,2025-09-28,Orthopedics,Scheduled,Mobile App,1050
+APT0727,2025-05-17,Cardiology,No-show,Walk-in,1400
+APT0728,2025-12-08,Pediatrics,Scheduled,Walk-in,650
+APT0729,2025-10-17,Dermatology,Completed,Walk-in,900
+APT0730,2025-08-27,Dermatology,Cancelled,Phone,850
+APT0731,2025-04-23,Orthopedics,Cancelled,Mobile App,1150
+APT0732,2025-04-09,Cardiology,Completed,Phone,1250
+APT0733,2025-01-12,Neurology,No-show,Walk-in,1500
+APT0734,2025-05-21,General Medicine,Completed,Walk-in,650
+APT0735,2025-07-26,Pediatrics,Cancelled,Walk-in,1000
+APT0736,2025-09-04,Neurology,Cancelled,Website,1150
+APT0737,2025-04-30,Cardiology,Completed,Mobile App,1350
+APT0738,2025-12-26,Pediatrics,Cancelled,Mobile App,700
+APT0739,2025-09-08,Neurology,Completed,Mobile App,1250
+APT0740,2025-10-15,General Medicine,Completed,Phone,900
+APT0741,2025-12-21,Cardiology,Cancelled,Walk-in,1400
+APT0742,2025-02-12,Cardiology,Cancelled,Walk-in,1550
+APT0743,2025-12-20,Neurology,Completed,Walk-in,1200
+APT0744,2025-11-27,Neurology,Completed,Phone,1450
+APT0745,2025-09-30,Cardiology,Completed,Mobile App,1500
+APT0746,2025-02-17,Dermatology,Completed,Phone,1050
+APT0747,2025-04-04,General Medicine,No-show,Phone,750
+APT0748,2025-07-20,Cardiology,Completed,Walk-in,1200
+APT0749,2025-07-05,Cardiology,Completed,Mobile App,1300
+APT0750,2025-10-03,General Medicine,Completed,Phone,600
+APT0751,2025-01-22,General Medicine,Cancelled,Mobile App,600
+APT0752,2025-04-30,Orthopedics,Completed,Website,1400
+APT0753,2025-09-01,Orthopedics,Completed,Website,1150
+APT0754,2025-07-03,General Medicine,Completed,Website,900
+APT0755,2025-03-17,Dermatology,Completed,Walk-in,1200
+APT0756,2025-09-04,Pediatrics,No-show,Website,750
+APT0757,2025-12-19,Dermatology,Scheduled,Phone,950
+APT0758,2025-09-12,Neurology,Completed,Mobile App,1200
+APT0759,2025-04-10,Orthopedics,Cancelled,Walk-in,1000
+APT0760,2025-02-21,Pediatrics,Completed,Mobile App,900
+APT0761,2025-10-17,Orthopedics,Completed,Walk-in,1350
+APT0762,2025-05-10,Pediatrics,Completed,Walk-in,1000
+APT0763,2025-05-06,General Medicine,Completed,Walk-in,500
+APT0764,2025-07-18,Neurology,No-show,Mobile App,1400
+APT0765,2025-01-02,Orthopedics,Scheduled,Phone,1150
+APT0766,2025-11-11,Neurology,Completed,Phone,1400
+APT0767,2025-01-30,Pediatrics,Completed,Phone,950
+APT0768,2025-03-20,Cardiology,Completed,Walk-in,1450
+APT0769,2025-08-04,Orthopedics,Completed,Website,1250
+APT0770,2025-07-18,Neurology,Completed,Walk-in,1350
+APT0771,2025-05-31,Orthopedics,Completed,Phone,1300
+APT0772,2025-02-20,Orthopedics,Completed,Phone,1050
+APT0773,2025-07-12,Dermatology,Completed,Website,1150
+APT0774,2025-03-31,Neurology,Completed,Phone,1400
+APT0775,2025-04-28,Orthopedics,Completed,Phone,1400
+APT0776,2025-10-22,Neurology,Completed,Walk-in,1400
+APT0777,2025-04-03,Orthopedics,No-show,Phone,1000
+APT0778,2025-08-24,Pediatrics,Cancelled,Phone,750
+APT0779,2025-09-07,Dermatology,Completed,Website,950
+APT0780,2025-09-23,Pediatrics,Completed,Walk-in,700
+APT0781,2025-01-12,Orthopedics,Completed,Walk-in,1150
+APT0782,2025-10-09,Cardiology,Completed,Website,1350
+APT0783,2025-05-26,General Medicine,Cancelled,Phone,900
+APT0784,2025-05-22,Orthopedics,Completed,Phone,1250
+APT0785,2025-05-23,Dermatology,Scheduled,Mobile App,1150
+APT0786,2025-11-06,Neurology,Cancelled,Website,1200
+APT0787,2025-09-18,Cardiology,Completed,Walk-in,1450
+APT0788,2025-01-24,Cardiology,Completed,Phone,1500
+APT0789,2025-08-11,Orthopedics,Completed,Phone,1050
+APT0790,2025-01-26,General Medicine,Completed,Mobile App,750
+APT0791,2025-01-29,Neurology,Completed,Website,1200
+APT0792,2025-06-12,Cardiology,Completed,Website,1550
+APT0793,2025-11-29,Neurology,Completed,Walk-in,1400
+APT0794,2025-04-01,General Medicine,Completed,Mobile App,500
+APT0795,2025-04-21,Dermatology,Scheduled,Walk-in,1200
+APT0796,2025-07-26,Cardiology,Completed,Walk-in,1200
+APT0797,2025-07-01,General Medicine,Scheduled,Mobile App,650
+APT0798,2025-09-02,General Medicine,Completed,Mobile App,850
+APT0799,2025-01-29,Dermatology,Scheduled,Walk-in,900
+APT0800,2025-10-06,Cardiology,Completed,Website,1550
+APT0801,2025-06-12,Neurology,Completed,Mobile App,1500
+APT0802,2025-01-10,Pediatrics,Completed,Mobile App,950
+APT0803,2025-04-08,Orthopedics,Completed,Walk-in,1250
+APT0804,2025-01-20,Pediatrics,Scheduled,Website,1000
+APT0805,2025-02-07,Dermatology,Cancelled,Website,1000
+APT0806,2025-01-06,Cardiology,Cancelled,Walk-in,1350
+APT0807,2025-11-28,Orthopedics,Scheduled,Walk-in,1050
+APT0808,2025-02-20,Dermatology,Completed,Website,1150
+APT0809,2025-09-18,General Medicine,Completed,Website,500
+APT0810,2025-09-10,Orthopedics,Cancelled,Mobile App,1000
+APT0811,2025-02-09,Orthopedics,Completed,Phone,1150
+APT0812,2025-12-30,Neurology,Completed,Walk-in,1150
+APT0813,2025-05-19,Neurology,Completed,Website,1500
+APT0814,2025-12-20,Orthopedics,Completed,Walk-in,1050
+APT0815,2025-11-10,Neurology,Scheduled,Website,1450
+APT0816,2025-02-23,Dermatology,Cancelled,Walk-in,900
+APT0817,2025-07-27,Neurology,Completed,Website,1100
+APT0818,2025-05-20,General Medicine,Completed,Mobile App,900
+APT0819,2025-06-11,Cardiology,Completed,Walk-in,1450
+APT0820,2025-06-20,Neurology,Completed,Website,1200
+APT0821,2025-12-20,Pediatrics,Completed,Walk-in,700
+APT0822,2025-03-27,Dermatology,Completed,Phone,1200
+APT0823,2025-04-06,Cardiology,Completed,Mobile App,1600
+APT0824,2025-04-28,Neurology,Cancelled,Mobile App,1150
+APT0825,2025-07-23,General Medicine,Completed,Mobile App,900
+APT0826,2025-08-01,Neurology,Cancelled,Mobile App,1400
+APT0827,2025-01-03,Dermatology,Completed,Phone,850
+APT0828,2025-12-31,Neurology,Cancelled,Website,1300
+APT0829,2025-10-10,Orthopedics,Scheduled,Phone,1150
+APT0830,2025-04-10,Neurology,Completed,Walk-in,1500
+APT0831,2025-05-02,Neurology,Completed,Website,1100
+APT0832,2025-01-10,Neurology,Completed,Phone,1450
+APT0833,2025-08-14,Neurology,Completed,Phone,1500
+APT0834,2025-09-18,Orthopedics,Completed,Walk-in,1300
+APT0835,2025-08-25,General Medicine,Completed,Website,700
+APT0836,2025-03-25,Neurology,Completed,Mobile App,1500
+APT0837,2025-03-15,Cardiology,Completed,Phone,1350
+APT0838,2025-04-18,Pediatrics,No-show,Phone,800
+APT0839,2025-08-08,Pediatrics,Completed,Website,750
+APT0840,2025-07-20,Cardiology,Completed,Mobile App,1300
+APT0841,2025-04-04,Dermatology,Completed,Phone,1050
+APT0842,2025-05-13,Orthopedics,Completed,Walk-in,1350
+APT0843,2025-09-15,Cardiology,Completed,Mobile App,1350
+APT0844,2025-01-09,Neurology,Scheduled,Phone,1350
+APT0845,2025-10-18,Orthopedics,Completed,Walk-in,1150
+APT0846,2025-08-16,Orthopedics,Cancelled,Website,1100
+APT0847,2025-03-25,Cardiology,Completed,Mobile App,1500
+APT0848,2025-12-22,Orthopedics,Completed,Website,1100
+APT0849,2025-10-25,Dermatology,Scheduled,Phone,800
+APT0850,2025-04-22,Dermatology,Completed,Website,950
+APT0851,2025-02-22,General Medicine,Completed,Website,900
+APT0852,2025-12-01,Neurology,No-show,Website,1150
+APT0853,2025-05-21,Neurology,Completed,Website,1500
+APT0854,2025-07-03,Orthopedics,Completed,Website,1200
+APT0855,2025-09-12,Orthopedics,Completed,Website,1250
+APT0856,2025-06-20,Dermatology,Completed,Mobile App,900
+APT0857,2025-09-15,Dermatology,Cancelled,Walk-in,950
+APT0858,2025-04-01,Neurology,Completed,Website,1400
+APT0859,2025-04-07,Dermatology,Completed,Phone,1000
+APT0860,2025-07-05,Cardiology,Completed,Website,1550
+APT0861,2025-02-12,Cardiology,Completed,Website,1600
+APT0862,2025-02-07,Pediatrics,Completed,Mobile App,800
+APT0863,2025-07-21,Dermatology,Completed,Website,1100
+APT0864,2025-06-21,Dermatology,Completed,Mobile App,800
+APT0865,2025-03-20,General Medicine,Completed,Mobile App,650
+APT0866,2025-09-09,Neurology,No-show,Mobile App,1400
+APT0867,2025-07-16,Orthopedics,Completed,Website,1200
+APT0868,2025-09-19,General Medicine,Completed,Website,600
+APT0869,2025-10-23,Orthopedics,Completed,Walk-in,1300
+APT0870,2025-03-25,Neurology,Completed,Mobile App,1200
+APT0871,2025-10-12,Orthopedics,Completed,Mobile App,1100
+APT0872,2025-10-25,Pediatrics,No-show,Phone,800
+APT0873,2025-06-07,Neurology,Completed,Mobile App,1450
+APT0874,2025-10-04,Pediatrics,No-show,Phone,1000
+APT0875,2025-05-17,Cardiology,Completed,Website,1350
+APT0876,2025-07-21,Orthopedics,Scheduled,Mobile App,1400
+APT0877,2025-09-01,Dermatology,Completed,Website,900
+APT0878,2025-11-18,Cardiology,Completed,Website,1600
+APT0879,2025-04-02,General Medicine,Completed,Mobile App,650
+APT0880,2025-02-21,Cardiology,Scheduled,Phone,1550
+APT0881,2025-03-26,General Medicine,Completed,Walk-in,900
+APT0882,2025-01-22,General Medicine,Completed,Phone,800
+APT0883,2025-03-08,Neurology,Completed,Website,1450
+APT0884,2025-06-11,Orthopedics,Completed,Phone,1050
+APT0885,2025-07-11,Dermatology,Completed,Mobile App,1200
+APT0886,2025-11-17,Pediatrics,Scheduled,Walk-in,1000
+APT0887,2025-07-11,General Medicine,Scheduled,Walk-in,900
+APT0888,2025-01-28,Cardiology,Cancelled,Walk-in,1400
+APT0889,2025-06-15,Dermatology,Completed,Mobile App,1050
+APT0890,2025-06-11,General Medicine,Completed,Walk-in,850
+APT0891,2025-12-05,General Medicine,Completed,Website,700
+APT0892,2025-04-26,Pediatrics,Scheduled,Walk-in,700
+APT0893,2025-03-22,Orthopedics,Scheduled,Walk-in,1250
+APT0894,2025-07-23,General Medicine,Completed,Website,650
+APT0895,2025-11-07,Orthopedics,Scheduled,Mobile App,1100
+APT0896,2025-09-11,Dermatology,No-show,Walk-in,1200
+APT0897,2025-05-27,Dermatology,Completed,Website,1000
+APT0898,2025-08-28,Orthopedics,Completed,Website,1100
+APT0899,2025-04-01,Neurology,Completed,Mobile App,1100
+APT0900,2025-02-22,Orthopedics,Completed,Mobile App,1200
